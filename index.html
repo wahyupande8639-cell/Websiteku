@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#10111b" />
+  <meta name="description" content="Portal klaim bansos member server Minecraft." />
+  <title>Bansos Member — Klaim Bantuan</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Bansos Member beranda"><span class="brand-icon">✦</span><span>BANSOS<span class="brand-muted">MEMBER</span></span></a>
+    <span class="live-pill"><i></i> PROGRAM AKTIF</span>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="eyebrow"><span>✦</span> PROGRAM BANTUAN KOMUNITAS</div>
+      <h1>Bantuan kecil,<br><span>semangat besar.</span></h1>
+      <p class="hero-copy">Khusus member server. Isi nama Minecraft kamu dan ikuti langkah klaim di bawah.</p>
+
+      <section class="claim-card" aria-labelledby="form-title">
+        <div class="card-heading">
+          <div><div class="step-label">PENDAFTARAN KLAIM</div><h2 id="form-title">Klaim bansos kamu</h2></div>
+          <div class="gift-icon">🎁</div>
+        </div>
+
+        <label for="minecraft-name">Username Minecraft</label>
+        <div class="input-wrap"><span class="input-prefix">⌁</span><input id="minecraft-name" maxlength="16" autocomplete="off" placeholder="Contoh: Steve123" /></div>
+        <p class="hint">Masukkan nama akun yang kamu gunakan di server.</p>
+
+        <div class="requirements">
+          <div class="requirements-title"><span>LANGKAH KLAIM</span><span class="optional">FOLLOW TIKTOK</span></div>
+          <p>1. Kunjungi TikTok admin melalui tombol di bawah.</p>
+          <a id="tiktok-link" class="tiktok-button" href="https://www.tiktok.com/@wahyulah334" target="_blank" rel="noopener noreferrer"><span class="tiktok-mark">♪</span> BUKA TIKTOK @WAHYULAH334 <span class="external">↗</span></a>
+          <p class="small-note">Buka profil TikTok admin. Setelah itu, kembali ke halaman ini untuk mengaktifkan tombol berikutnya. Website tidak memeriksa status follow.</p>
+        </div>
+
+        <button id="continue-button" class="primary-button" type="button" disabled>SAYA SUDAH KEMBALI <span>→</span></button>
+        <div id="status" class="status" role="status" aria-live="polite"></div>
+
+        <section id="claim-panel" class="claim-panel" hidden>
+          <div class="success-icon">✓</div>
+          <h3>Langkah awal selesai</h3>
+          <p>Nama Minecraft sudah dicatat di halaman ini. Untuk keamanan, klaim hadiah sebenarnya perlu dihubungkan ke akun Minecraft kamu.</p>
+          <button id="claim-button" class="secondary-button" type="button">LANJUT KE KLAIM <span>→</span></button>
+          <p id="claim-message" class="small-note"></p>
+        </section>
+      </section>
+
+      <div class="trust-row"><span>◈</span> Satu klaim per akun untuk setiap periode bantuan</div>
+    </section>
+
+    <section class="info-grid" aria-label="Informasi program">
+      <article class="info-card"><span class="info-icon">⚡</span><h3>Praktis</h3><p>Ikuti langkah klaim dari satu halaman.</p></article>
+      <article class="info-card"><span class="info-icon">♧</span><h3>Untuk member</h3><p>Program bantuan komunitas server.</p></article>
+      <article class="info-card"><span class="info-icon">⌑</span><h3>Terdata</h3><p>Pengiriman hadiah nantinya tercatat di sistem server.</p></article>
+    </section>
+  </main>
+
+  <footer><span>© <span id="year"></span> Bansos Member</span><span>Made for the community · <a href="https://www.tiktok.com/@wahyulah334" target="_blank" rel="noopener noreferrer">@wahyulah334</a></span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
