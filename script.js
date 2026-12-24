@@ -41,7 +41,28 @@ continueButton.addEventListener('click', () => {
   claimMessage.textContent = 'Demo tampilan: belum ada uang yang dikirim ke server.';
 });
 
-claimButton.addEventListener('click', () => {
-  if (!currentUsername) return;
-  claimMessage.textContent = `Username ${currentUsername} siap diproses. Integrasi backend dan plugin Minecraft belum dipasang, jadi ini belum membuat klaim atau mengirim money.`;
+const followButton = document.getElementById("followButton");
+const returnButton = document.getElementById("returnButton");
+
+const storageKey = "tiktok_visited";
+
+function updateButton() {
+    const visited = sessionStorage.getItem(storageKey) === "true";
+
+    returnButton.disabled = !visited;
+    returnButton.style.opacity = visited ? "1" : "0.5";
+}
+
+followButton.addEventListener("click", () => {
+    sessionStorage.setItem(storageKey, "true");
+    updateButton();
 });
+
+returnButton.addEventListener("click", () => {
+    if (sessionStorage.getItem(storageKey) === "true") {
+        // Lanjutkan ke tahap berikutnya
+        window.location.href = "klaim.html";
+    }
+});
+
+updateButton();
